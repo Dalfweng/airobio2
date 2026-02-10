@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Airobio — Accueil</title>
+  <meta name="description" content="Airobio — prestations de dératisation, nettoyage et traitement d'insectes.">
+  <link rel="icon" href="logo_web.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <style>
+      .hero {
+      background-image: url('assets/background/airobio.png');
+      background-size: cover;
+      background-position: center right;
+      position: relative;
+      color: #fff;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg, rgba(12,32,60,0.86) 0%, rgba(12,32,60,0.65) 45%, rgba(12,32,60,0.25) 100%);}
+    .hero-inner{position:relative;z-index:2;display:flex;gap:24px;align-items:center;width:100%;}
+    .hero-content{max-width:640px;padding:64px 20px 64px 40px}
+    .hero-badge{display:inline-block;background:#1fc15a;color:#fff;padding:6px 12px;border-radius:20px;font-weight:700;font-family:cooperative;margin-bottom:18px;letter-spacing: 3px;}
+    .hero-title{font-family:Baron Neue;font-size:75px;line-height:1.02;margin:0 0 25px}
+    .hero-title span{display:block}
+    .hero-title .line-a{margin-bottom:18px}
+    .hero-lead{color:rgba(255,255,255,0.9);margin-bottom:18px}
+    .service-cards{display:flex;gap:18px;margin:-40px 0 40px;padding:0 6px}
+    .card{flex:1;background:#fff;border-radius:8px;padding:20px;box-shadow:0 8px 24px rgba(0,0,0,0.08);color:#071617}
+    .card.alt{background:var(--accent);color:#fff}
+    .card h4{margin:0 0 8px;font-family:cooperative}
+    /* Features row under hero: icons row + labels row */
+    .features-grid{display:flex;flex-direction:column;gap:10px}
+    .features-icons, .features-labels{display:flex;gap:40px;justify-content:space-between;overflow-x:auto}
+    .features-icons{align-items:center}
+    .features-labels{align-items:flex-start}
+    .features-icons .feature-icon{width:64px;height:64px;display:flex;align-items:center;justify-content:center;margin:0 auto}
+    .features-labels .feature-label{flex:1 1 20%;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+    .feature-title{font-family:Open Sans, cooperative;font-weight:600;color:#111;margin-top:6px}
+    .feature-subtitle{font-family:cooperative;font-size:12px;margin-top:6px;text-transform:uppercase;color:#333}
+  </style>
+</head>
+<body>
+  <!-- top contact strip (aligned right) -->
+  <div class="top-contact" role="banner" aria-label="Contact">
+    <div class="wrap">
+      <a class="contact-btn" href="contact.html">Nous contacter</a>
+    </div>
+  </div>
+
+  <!-- main navigation -->
+  <header class="main-nav" role="navigation" aria-label="Navigation principale">
+      <div class="wrap nav-inner">
+      <a class="logo" href="index.html" aria-label="Accueil">
+        <img src="assets/airobio_transparant_color_large.png" alt="Airobio" />
+      </a>
+
+      <button class="menu-toggle" aria-controls="main-menu" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+
+      <nav id="main-menu" class="menu" aria-label="Menu principal">
+        <button class="menu-item" data-dropdown="deratisation" aria-haspopup="true" aria-expanded="false">Dératisation</button>
+        <button class="menu-item" data-dropdown="insectes" aria-haspopup="true" aria-expanded="false">Désinsectisation</button>
+        <button class="menu-item" data-dropdown="nettoyage" aria-haspopup="true" aria-expanded="false">Désinfection | Nettoyage</button>
+        <a class="menu-item" href="quisommenous.html" role="link">📍Qui somme Nous?</a>
+      </nav>
+    </div>
+
+    <div class="dropdown" data-for="nettoyage" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="diogene.html">Diogène et logement insalubre</a>
+        <a href="vitres.html">Vitres</a>
+        <a href="desinfection.html">Désinfection</a>
+        <a href="copro.html">Copropriétés et bureaux</a>
+        <a href="fin_de_chantier.html">Fin de chantiers</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="deratisation" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="souris.html">Souris</a>
+        <a href="rats.html">Rats</a>
+        <a href="taupes.html">Taupes</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="insectes" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="frelons.html">Frelons & Guêpes</a>
+        <a href="punaise_diabolique.html">Punaise diabolique</a>
+        <a href="moustiques.html">Moustique</a>
+        <a href="blattes.html">Blattes &amp; Cafards</a>
+        <a href="punaise_de_lit.html">Punaise de lit</a>
+        <a href="puces.html">Puces</a>
+        <a href="chenilles.html">Chenilles</a>
+        <a href="fourmis.html">Fourmis</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" >
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+         <h1 class="hero-title">Airobio</h1>
+         <p class="hero-lead">Votre société de lutte contre les nuisibles specialisé dans la dératisation, la désinsectisation et le nettoyage professionnel.</p>
+         <a href="contact.html" class="contact-btn">devis offert</a>
+        <a href="tel:+33553703369" class="contact-btn">05 53 70 33 69</a>
+        </div>
+      </div>
+    </section>
+  <section class="wrap">
+    <section class="presentation" aria-labelledby="presentation-title">
+      <div class="presentation-inner">
+      <h2 id="presentation-title" class="presentation-title">présentation</h2>
+
+      <article class="presentation-contact" aria-labelledby="nous-contacter">
+        <div class="presentation-contact-inner">
+          <div class="presentation-text" id="presentation-text">
+            <h3 id="nous-contacter" class="contact-heading">📍Nous contacter et nous rencontrer</h3>
+            <div class="contact-details">
+            <h4 class="subheading">Le Cœur de Notre Activité : Notre Agence AIROBIO</h4>
+
+            <p>
+              Située stratégiquement au 16 Place de la Révolution, 47300 Villeneuve-sur-Lot, notre agence est le point de rencontre privilégié pour toutes vos problématiques de lutte contre les nuisibles.
+              Nous vous accueillons dans nos locaux pour vous présenter une sélection experte de produits de dératisation et de désinsectisation de haute performance.
+            </p>
+
+            <h4 class="subheading">Planifiez Votre Intervention Professionnelle</h4>
+            <ul>
+              <li>Organiser un rendez‑vous sur site pour une évaluation complète de votre situation.</li>
+              <li>Établir un devis personnalisé, détaillé et sans engagement.</li>
+            </ul>
+
+            <h4 class="subheading">Contact et Proximité</h4>
+            <p>Pour toute demande d'information, de devis urgent, ou pour prendre rendez-vous, vous pouvez nous joindre directement :</p>
+            <ul>
+              <li>Par Téléphone : au 05 53 70 33 69. Notre équipe locale, spécialisée et réactive, est à votre écoute pour vous apporter un premier niveau de conseil et organiser rapidement l'intervention sur le Grand Villeneuvois.</li>
+              <li>En Agence : Venez nous rencontrer à l'adresse
+            </ul>
+            <p class="commitment">AIROBIO s'engage à vous garantir une tranquillité d'esprit retrouvée grâce à des solutions efficaces et respectueuses.</p>
+            </div>
+          </div>
+
+          <figure class="contact-images" aria-hidden="true">
+            <img src="assets/agency-front.jpg" alt="Façade de l'agence Airobio">
+            <img src="assets/agency-interior.jpg" alt="Intérieur de l'agence Airobio">
+          </figure>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <!-- BOUTIQUE -->
+    <section class="boutique" aria-labelledby="boutique-title">
+      <div class="wrap boutique-inner">
+        <div class="boutique-content">
+          <h2 id="boutique-title" class="boutique-title">boutique</h2>
+
+          <h3 class="boutique-subtitle">🛒Notre sélection de produits anti‑nuisibles en boutique</h3>
+
+          <p class="boutique-lead">
+            Découvrez au sein de notre agence un espace de vente spécialisé, rigoureusement sélectionné pour vous offrir des solutions efficaces et professionnelles,
+            idéales pour la prévention et la gestion des petites infestations domestiques.
+          </p>
+
+          <p><strong>Une Offre Diversifiée pour Prévenir et Traiter les Débuts d'Infestation</strong></p>
+          <p style="padding-top: 15px;">Notre rayonnage met en avant une gamme complète, structurée pour répondre aux besoins d'anticipation et de traitement rapide :</p>
+
+          <ul class="boutique-list">
+            <li>
+              <strong>Solutions de Dératisation Préventives et Ciblées (Gamme DIGRAIN) :</strong>
+              <ul>
+                <li><strong>Appâts et Rodenticides pour Contrôle Initial</strong> : Vous trouverez des produits de type <strong>"Pâtes Fraîches"</strong>  (comme les pâtes Digrain) et des boîtes d'appât, parfaits pour mettre en place une barrière préventive ou traiter les premiers signes de présence de rongeurs (rats et souris).</li>
+                <li><strong>Pièges et Trappes</strong>: Des solutions mécaniques et des postes sécurisés, comme les <strong>"Postes et Appâts"</strong> de la marque DIGRAIN, sont disponibles. Ces outils sont essentiels pour la surveillance régulière et la maîtrise d'une petite colonie.</li>
+              </ul>
+            </li>
+
+            <li>
+              <strong>Produits de Désinsectisation pour Traitements Initiaux et Périodiques :</strong>
+              <ul>
+                <li><strong>Aérosols et Insecticides Concentrés</strong> : Nous proposons des sprays et des produits liquides pour l'intérieur et l'extérieur, ciblant un large éventail d'insectes. Ces produits sont particulièrement efficaces en traitement de choc localisé ou pour une application préventive saisonnière (contre les fourmis, cafards, etc.).</li>
+                <li><strong>Répulsifs et Aérosols Spécifiques</strong> : Nous avons également des flacons pour la destruction des insectes volants ou l'assainissement, des alliés précieux pour maintenir un environnement sain.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="boutique-figure" aria-hidden="true">
+          <img src="assets/shop-shelf.jpg" alt="Étagère de produits en boutique Airobio" class="boutique-image">
+        </figure>
+      </div>
+    </section>
+  </section>
+  </main>
+
+  <!-- remplace le footer précédent par ce bandeau -->
+  <footer class="site-banner" role="contentinfo" aria-label="Bandeau inférieur">
+    <div class="wrap">
+      <div class="banner-left" aria-hidden="false">
+        <div class="left-item phone">
+          <h4>Téléphone :</h4>
+          <div>05 53 70 33 69<br>06 49 26 22 95</div>
+        </div>
+        <div class="left-item address">
+          <h4>Adresse :</h4>
+          <div>16 place de la révolution,<br>47300 Villeneuve‑sur‑Lot</div>
+        </div>
+      </div>
+
+      <div class="banner-center" aria-hidden="false">
+        <a href="/" class="footer-logo" aria-label="AIROBIO — Accueil">
+          <img src="logo.png" alt="AIROBIO">
+        </a>
+      </div>
+
+      <div class="banner-right" aria-hidden="false">
+        <div class="social">
+          <h4>Nos réseaux sociaux :</h4>
+          <div class="social-links">
+            <a href="#" class="social-btn facebook" aria-label="Facebook">Facebook</a>
+            <a href="#" class="social-btn instagram" aria-label="Instagram">Instagram</a>
+          </div>
+        </div>
+        <div class="siret">SIRET : 507 648 418 00022</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- script externe -->
+  <script src="script.js" defer></script>
+</body>
+
+</html>
+
+

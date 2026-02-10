@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Airobio — Dératisation Souris</title>
+  <meta name="description" content="Dératisation professionnelle des souris. Éliminez les risques d'infestation avec AIROBIO.">
+  <link rel="icon" href="logo_web.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <style>
+      .hero {
+      background-image: url('assets/background/souris.png');
+      background-size: cover;
+      background-position: center right;
+      position: relative;
+      color: #fff;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg, rgba(12,32,60,0.86) 0%, rgba(12,32,60,0.65) 45%, rgba(12,32,60,0.25) 100%);}
+    .hero-inner{position:relative;z-index:2;display:flex;gap:24px;align-items:center;width:100%;}
+    .hero-content{max-width:640px;padding:64px 20px 64px 40px}
+    .hero-badge{display:inline-block;background:#1fc15a;color:#fff;padding:6px 12px;border-radius:20px;font-weight:700;font-family:cooperative;margin-bottom:18px;letter-spacing: 3px;}
+    .hero-title{font-family:Baron Neue;font-size:75px;line-height:1.02;margin:0 0 25px}
+    .hero-title span{display:block}
+    .hero-title .line-a{margin-bottom:18px}
+    .hero-lead{color:rgba(255,255,255,0.9);margin-bottom:18px}
+    .service-cards{display:flex;gap:18px;margin:-40px 0 40px;padding:0 6px}
+    .card{flex:1;background:#fff;border-radius:8px;padding:20px;box-shadow:0 8px 24px rgba(0,0,0,0.08);color:#071617}
+    .card.alt{background:var(--accent);color:#fff}
+    .card h4{margin:0 0 8px;font-family:cooperative}
+    /* Features row under hero: icons row + labels row */
+    .features-grid{display:flex;flex-direction:column;gap:10px}
+    .features-icons, .features-labels{display:flex;gap:40px;justify-content:space-between;overflow-x:auto}
+    .features-icons{align-items:center}
+    .features-labels{align-items:flex-start}
+    .features-icons .feature-icon{width:64px;height:64px;display:flex;align-items:center;justify-content:center;margin:0 auto}
+    .features-labels .feature-label{flex:1 1 20%;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+    .feature-title{font-family:Open Sans, cooperative;font-weight:600;color:#111;margin-top:6px}
+    .feature-subtitle{font-family:cooperative;font-size:12px;margin-top:6px;text-transform:uppercase;color:#333}
+  </style>
+</head>
+<body>
+  <div class="top-contact" role="banner" aria-label="Contact">
+    <div class="wrap">
+      <a class="contact-btn" href="contact.html">Nous contacter</a>
+    </div>
+  </div>
+
+  <header class="main-nav" role="navigation" aria-label="Navigation principale">
+     <div class="wrap nav-inner">
+      <a class="logo" href="index.html" aria-label="Accueil">
+        <img src="assets/airobio_transparant_color_large.png" alt="Airobio" />
+      </a>
+
+      <button class="menu-toggle" aria-controls="main-menu" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+
+      <nav id="main-menu" class="menu" aria-label="Menu principal">
+        <button class="menu-item" data-dropdown="deratisation" aria-haspopup="true" aria-expanded="false">Dératisation</button>
+        <button class="menu-item" data-dropdown="insectes" aria-haspopup="true" aria-expanded="false">Désinsectisation</button>
+        <button class="menu-item" data-dropdown="nettoyage" aria-haspopup="true" aria-expanded="false">Désinfection | Nettoyage</button>
+        <a class="menu-item" href="quisommenous.html" role="link">📍Qui somme Nous?</a>
+      </nav>
+    </div>
+
+    <div class="dropdown" data-for="nettoyage" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="diogene.html">Diogène et logement insalubre</a>
+        <a href="vitres.html">Vitres</a>
+        <a href="desinfection.html">Désinfection</a>
+        <a href="copro.html">Copropriétés et bureaux</a>
+        <a href="fin_de_chantier.html">Fin de chantiers</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="deratisation" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="souris.html">Souris</a>
+        <a href="rats.html">Rats</a>
+        <a href="taupes.html">Taupes</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="insectes" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="frelons.html">Frelons & Guêpes</a>
+        <a href="punaise_diabolique.html">Punaise diabolique</a>
+        <a href="moustiques.html">Moustique</a>
+        <a href="blattes.html">Blattes &amp; Cafards</a>
+        <a href="punaise_de_lit.html">Punaise de lit</a>
+        <a href="puces.html">Puces</a>
+        <a href="chenilles.html">Chenilles</a>
+        <a href="fourmis.html">Fourmis</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+         <h1 class="hero-title">souris</h1>
+         <p class="hero-lead">Les souris vous envahissent ? Airobio intervient rapidement et efficacement pour éliminer les rongeurs indésirables de votre logement ou de votre entreprise.</p>
+         <a href="contact.html" class="contact-btn">devis offert</a>
+        <a href="tel:+33553703369" class="contact-btn">05 53 70 33 69</a>
+        </div>
+      </div>
+    </section>
+  <section class="wrap page-souris">
+    <section class="souris-engagement">
+      <h2 class="diogene-heading">✅ NOS ENGAGEMENTS</h2>
+      
+      <table class="engagement-table">
+        <tr>
+          <td><strong>Expertise Certifiée :</strong></td>
+          <td>Nos intervenants sont certifiés CERTIBIOCIDE avec une formation continue aux dernières techniques de dessourisation.</td>
+        </tr>
+        <tr>
+          <td><strong>Sécurité Maximale :</strong></td>
+          <td>Nous utilisons des produits homologués, stockés de façon sécurisée, et appliquons des protocoles strictement encadrés par la réglementation.</td>
+        </tr>
+        <tr>
+          <td><strong>Suivi et Prévention :</strong></td>
+          <td>Un plan d'action sur mesure avec visites de suivi périodiques pour assurer une tranquillité d'esprit durable.</td>
+        </tr>
+        <tr>
+          <td><strong>Respect de l'Environnement :</strong></td>
+          <td>Nous privilégions les méthodes non toxiques et les solutions d'exclusion pour minimiser l'impact environnemental.</td>
+        </tr>
+      </table>
+
+      <p class="engagement-closing"><strong>⚠️ Important :</strong> Une infestation de souris détectée précocement est beaucoup plus facile et moins onéreuse à traiter. N'attendez pas que le problème s'aggrave. Contactez AIROBIO dès les premiers signes pour une intervention rapide et efficace.</p>
+    </section>
+    
+    <section class="souris-hero page-diogene">
+       <div class="diogene-grid reverse">
+        <div class="diogene-text">
+        <h2 class="diogene-heading">🐭 DESSOURISATION PROFESSIONNELLE : ÉLIMINEZ LES RISQUES D'INFESTATION</h2>
+          <p class="lead">La présence de souris dans un logement ou des locaux professionnels n'est pas un simple désagrément. Ces rongeurs, extrêmement prolifiques et capables de se faufiler dans les interstices de seulement 6 mm, représentent un triple danger :</p>
+          
+          <ol class="souris-risks">
+            <li><strong>Risque Sanitaire :</strong> Elles sont porteuses de virus et de bactéries transmissibles (salmonellose, leptospirose) et souillent les surfaces et denrées alimentaires via leurs excréments et leur urine.</li>
+            <li><strong>Dégâts Matériels :</strong> Leurs dents croissante les obligent à ronger câbles électriques (risque d'incendie), isolants, placo-plâtre et structures en bois.</li>
+            <li><strong>Stress et Nuisance :</strong> AIROBIO, expert en lutte anti-nuisibles, vous propose une solution d'éducation et de prévention durable, adaptée à la spécificité des infestations de souris.</li>
+          </ol>
+        </div>
+
+        <figure class="diogene-figure">
+          <img src="assets/rats1.png" alt="Souris dessourisation professionnelle" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="souris-signs page-diogene">
+      <div class="diogene-grid">
+        <figure class="diogene-figure">
+          <img src="assets/rats2.png" alt="Signes d'infestation de souris" />
+        </figure>
+        <div class="diogene-text">
+          <h2 class="diogene-heading">🔍 LES SIGNES QUI NE TROMPENT PAS</h2>
+          
+          <p>Si vous suspectez la présence de souris, une inspection rapide s'impose. Ne laissez pas une infestation s'installer :</p>
+          
+          <ul class="signs-list">
+        <li><strong>Bruits Nocturnes :</strong> Des grattements, cliquètements ou bruits de déplacement dans les cloisons, particulièrement la nuit (ils sont nocturnes).</li>
+        <li><strong>Excréments :</strong> Petites crottes noires et fines, en forme de grain de riz, souvent retrouvées près des sources de nourriture (garde-manger) ou le long des plinthes.</li>
+        <li><strong>Traces de Grignotage :</strong> Emballages alimentaires déchirés, câbles ou papiers rongés.</li>
+        <li><strong>Traces de Graisse :</strong> Marques sombres et huileuses le long des murs, chemins réguliers empruntés par les rongeurs.</li>
+        <li><strong>Odeur Caractéristique :</strong> Forte odeur musquée d'ammoniaque, particulièrement concentrée près des nids.</li>
+      </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="souris-protocol page-diogene">
+      <div class="diogene-grid reverse">
+        <div class="diogene-text-rats">
+          <h2 class="diogene-heading">🛡️ LE PROTOCOLE D'ÉRADICATION AIROBIO (DESSOURISATION)</h2>
+          
+          <p>L'efficacité contre les souris repose sur une approche méthodique qui va de l'identification à la sécurisation des lieux.</p>
+
+          <div class="protocol-steps">
+        <div class="protocol-step">
+          <h3>1. Diagnostic Précis</h3>
+          <p>Notre technicien CERTIBIOCIDE effectue une inspection complète pour :</p>
+          <ul>
+            <li>Identifier l'espèce (souris domestique, mulot, etc.)</li>
+            <li>Localiser les points d'entrée (trous de passage) et les zones de nidification.</li>
+            <li>Évaluer le niveau d'infestation.</li>
+          </ul>
+        </div>
+
+        <div class="protocol-step">
+          <h3>2. Traitement Curatif Ciblé</h3>
+          <p>Nous sélectionnons la méthode la plus sûre et la plus efficace pour votre environnement :</p>
+          <ul>
+            <li><strong>Appâts Rodenticides :</strong> Sécurisation de l'utilisation de produits professionnels de haute performance, placés dans des boîtes fermées et verrouillées aux animaux domestiques.</li>
+            <li><strong>Traitements spécifiques :</strong> Nos produits sont adaptés aux zones sensibles (restauration, industrie alimentaire) et respectent les normes de sécurité alimentaire (HACCP) sans laisser de résidus toxiques.</li>
+          </ul>
+        </div>
+
+        <div class="protocol-step">
+          <h3>3. Prévention et Sécurisation (Exclusion)</h3>
+          <p>La solution durable passe par l'empêchement de l'accès :</p>
+          <ul>
+            <li>Conseils et assistance pour le <strong>calfeutrage des points d'entrée</strong> (bouchage des fissures, sécurisation des passages de canalisations).</li>
+            <li>Mise en place de <strong>barrières physiques</strong> ou de dispositifs de monitoring pour prévenir toute réinfestation future.</li>
+          </ul>
+        </div>
+      </div>
+        </div>
+        <figure class="diogene-figure-rats">
+          <img class="img-right-rats" src="assets/rats3.png" alt="Protocole d'éradication des souris" />
+        </figure>
+      </div>
+    </section>
+
+    
+  </section>
+  </main>
+
+  <footer class="site-banner" role="contentinfo" aria-label="Bandeau inférieur">
+    <div class="wrap">
+      <div class="banner-left">
+        <div class="left-item phone">
+          <h4>Téléphone :</h4>
+          <div>05 53 70 33 69<br>06 49 26 22 95</div>
+        </div>
+      </div>
+
+      <div class="banner-center">
+        <a href="/" class="footer-logo" aria-label="AIROBIO — Accueil">
+          <img src="logo.png" alt="AIROBIO">
+        </a>
+      </div>
+
+      <div class="banner-right">
+        <div class="social-links">
+          <a href="#" class="social-btn facebook">Facebook</a>
+          <a href="#" class="social-btn instagram">Instagram</a>
+        </div>
+        <div class="siret">SIRET : 507 648 418 00022</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+

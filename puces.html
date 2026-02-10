@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Airobio — Élimination des Puces</title>
+  <meta name="description" content="Élimination professionnelle des puces. Protection de votre habitat et de vos animaux de compagnie avec AIROBIO.">
+  <link rel="icon" href="logo_web.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <style>
+      .hero {
+      background-image: url('assets/background/puces.png');
+      background-size: cover;
+      background-position: center right;
+      position: relative;
+      color: #fff;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg, rgba(12,32,60,0.86) 0%, rgba(12,32,60,0.65) 45%, rgba(12,32,60,0.25) 100%);}
+    .hero-inner{position:relative;z-index:2;display:flex;gap:24px;align-items:center;width:100%;}
+    .hero-content{max-width:640px;padding:64px 20px 64px 40px}
+    .hero-badge{display:inline-block;background:#1fc15a;color:#fff;padding:6px 12px;border-radius:20px;font-weight:700;font-family:cooperative;margin-bottom:18px;letter-spacing: 3px;}
+    .hero-title{font-family:Baron Neue;font-size:75px;line-height:1.02;margin:0 0 25px}
+    .hero-title span{display:block}
+    .hero-title .line-a{margin-bottom:18px}
+    .hero-lead{color:rgba(255,255,255,0.9);margin-bottom:18px}
+    .service-cards{display:flex;gap:18px;margin:-40px 0 40px;padding:0 6px}
+    .card{flex:1;background:#fff;border-radius:8px;padding:20px;box-shadow:0 8px 24px rgba(0,0,0,0.08);color:#071617}
+    .card.alt{background:var(--accent);color:#fff}
+    .card h4{margin:0 0 8px;font-family:cooperative}
+    /* Features row under hero: icons row + labels row */
+    .features-grid{display:flex;flex-direction:column;gap:10px}
+    .features-icons, .features-labels{display:flex;gap:40px;justify-content:space-between;overflow-x:auto}
+    .features-icons{align-items:center}
+    .features-labels{align-items:flex-start}
+    .features-icons .feature-icon{width:64px;height:64px;display:flex;align-items:center;justify-content:center;margin:0 auto}
+    .features-labels .feature-label{flex:1 1 20%;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+    .feature-title{font-family:Open Sans, cooperative;font-weight:600;color:#111;margin-top:6px}
+    .feature-subtitle{font-family:cooperative;font-size:12px;margin-top:6px;text-transform:uppercase;color:#333}
+  </style>
+</head>
+<body>
+  <div class="top-contact" role="banner" aria-label="Contact">
+    <div class="wrap">
+      <a class="contact-btn" href="contact.html">Nous contacter</a>
+    </div>
+  </div>
+
+  <header class="main-nav" role="navigation" aria-label="Navigation principale">
+  <div class="wrap nav-inner">
+      <a class="logo" href="index.html" aria-label="Accueil">
+        <img src="assets/airobio_transparant_color_large.png" alt="Airobio" />
+      </a>
+
+      <button class="menu-toggle" aria-controls="main-menu" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+
+      <nav id="main-menu" class="menu" aria-label="Menu principal">
+        <button class="menu-item" data-dropdown="deratisation" aria-haspopup="true" aria-expanded="false">Dératisation</button>
+        <button class="menu-item" data-dropdown="insectes" aria-haspopup="true" aria-expanded="false">Désinsectisation</button>
+        <button class="menu-item" data-dropdown="nettoyage" aria-haspopup="true" aria-expanded="false">Désinfection | Nettoyage</button>
+        <a class="menu-item" href="quisommenous.html" role="link">📍Qui somme Nous?</a>
+      </nav>
+    </div>
+
+    <div class="dropdown" data-for="nettoyage" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="diogene.html">Diogène et logement insalubre</a>
+        <a href="vitres.html">Vitres</a>
+        <a href="desinfection.html">Désinfection</a>
+        <a href="copro.html">Copropriétés et bureaux</a>
+        <a href="fin_de_chantier.html">Fin de chantiers</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="deratisation" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="souris.html">Souris</a>
+        <a href="rats.html">Rats</a>
+        <a href="taupes.html">Taupes</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="insectes" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="frelons.html">Frelons & Guêpes</a>
+        <a href="punaise_diabolique.html">Punaise diabolique</a>
+        <a href="moustiques.html">Moustique</a>
+        <a href="blattes.html">Blattes &amp; Cafards</a>
+        <a href="punaise_de_lit.html">Punaise de lit</a>
+        <a href="puces.html">Puces</a>
+        <a href="chenilles.html">Chenilles</a>
+        <a href="fourmis.html">Fourmis</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" >
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+         <h1 class="hero-title">puces</h1>
+         <p class="hero-lead">Les puces vous envahissent ? Airobio intervient rapidement et efficacement pour éliminer les puces indésirables de votre logement ou de votre entreprise.</p>
+         <a href="contact.html" class="contact-btn">devis offert</a>
+        <a href="tel:+33553703369" class="contact-btn">05 53 70 33 69</a>
+        </div>
+      </div>
+    </section>
+<section class="wrap page-puces">
+    <section class="puces-hero">
+      <div class="diogene-grid reverse page-diogene">
+        <div class="diogene-text">
+          <h2 class="diogene-heading">🐾 LES PUCES : L'ENNEMI DES ANIMAUX ET DE LA MAISON</h2>
+          
+          <p>La puce est un insecte sauteur, dans ses ailes, de petite taille (2 à 8 mm) qui se nourrit du sang des mammifères et des oiseaux. En France, la plus fréquente est la <strong>Puce du Chat (Ctenocephalides felis)</strong>, qui est aussi la principale responsable des infestations chez les humains. L'infestation par les puces est sourcilleuse : on ne voit que 5 % de la population (les adultes sur l'animal) tandis que <strong>95 % des puces (œufs, larves, et cocons) se développent dans votre environnement</strong>, principalement sur les textiles et la literie.</p>
+          <h2 class="diogene-heading">🩸DANGERS ET NUISANCES : PLUS QUE DE SIMPLES PIQÛRES</h2>
+      
+      <p>L'impact des puces est à la fois sanitaire (pour l'homme et l'animal) et au confort :</p>
+      
+      <ul>
+        <li>
+          <strong>Dermatite par Allergie aux Piqûres de Puces (DAPP) :</strong> Chez les animaux domestiques, l'allergie à la salive de puce est la cause la plus fréquente des démangeaisons intensives. La simple salive de puce est la cause la plus fréquente des démangeaisons intensives. La simple salive de puce est la cause la plus fréquente des démangeaisons intensives des dommages importants, rougeurs et pertes de poils.
+        </li>
+        <li>
+          <strong>Transmission de Parasites :</strong> Les puces peuvent transmettre le Dipylidium caninum (un ver plat) à l'animal s'il ingère une puce contaminée, et l'infestation puce contaminée, et l'infestation des puces est la cause la plus fréquente des dommages importants, rougeurs et pertes de poils d'humains.
+        </li>
+        <li>
+          <strong>Inconfort Humain :</strong> Les humains sont piqués (généralement sur les chevilles, les jambes et les pieds) lorsque l'animal hôte habituel est absent. Les piqûres, souvent groupées, provoquent des démangeaisons intenses.
+        </li>
+        <li>
+          <strong>Prolifération Rapide :</strong> Une seule femelle pond plusieurs dizaines d'œufs par jour. Le cycle de vie très court (parfois moins de 20 jours) permet une explosion rapide de la population dans les moindres fissures, tapis et moquettes.
+        </li>
+      </ul>
+        </div>
+
+        <figure class="diogene-figure">
+          <img src="assets/puces4.png" alt="Puce de chat" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="puces-protocol page-diogene">
+      <h2 class="diogene-heading">🛡️LE PROTOCOLE D'ERADICATION AIROBIO : TRAITEMENT DE L'HABITAT</h2>
+      
+      <p>L'éradication des puces est un défi de taille, notamment à cause du cocon de la puce, qui peut rester en dormance (diapause) pendant plusieurs mois et échapper facilement aux insecticides. AIROBIO intervient pour briser ce cycle de vie et traiter la totalité de l'habitat :</p>
+
+      <div class="puces-protocol-grid">
+        <figure class="puces-protocol-figure">
+          <img src="assets/puces5.png" alt="Protocole de traitement des puces" class="puces-protocol-img" />
+        </figure>
+        <div class="diogene-text">
+          <div class="protocol-steps">
+            <div class="protocol-step">
+              <h3>1. 🔍 Diagnostic et Préparation</h3>
+              <ul>
+                <li><strong>Identification des Zones à Risque :</strong> Détermination des zones de repos des animaux (paniers, canapés) où la concentration d'œufs et de larves est maximale.</li>
+                <li><strong>Préparation du Site :</strong> Conseils au client pour l'aspiration et le lavage du linge à haute température (60°C minimum) avant notre intervention.</li>
+              </ul>
+            </div>
+
+            <div class="protocol-step">
+              <h3>2. 🧴 Le Double Traitement Biocide</h3>
+              <p>Pour une efficacité totale, nous ciblons les adultes et les formes immatures :</p>
+              <ul>
+                <li><strong>Insecticide Choc (Adulticide) :</strong> L'application par pulvérisation ou nébulisation d'un biocide de choc pour tuer immédiatement les puces adultes présentes sur les surfaces.</li>
+                <li><strong>Régulateur de Croissance Insectes (IGR) :</strong> C'est l'étape cruciale. Nous appliquons un IGR qui bloque le développement des œufs et des larves, empêchant ainsi l'émergence d'une nouvelle génération de puces.</li>
+              </ul>
+            </div>
+
+            <div class="protocol-step">
+              <h3>3. 🔄 Suivi et Contrôle de Remanence</h3>
+              <ul>
+                <li><strong>Intervention en Deux Passages :</strong> Compte tenu de la résistance du cocon et de l'éclosion différée, un <strong>deuxième passage est souvent essentiel</strong> après 10 à 15 jours. Le premier traitement "réveille" les cocons dormants ; le second passage tue les adultes qui en sont issus avant qu'ils ne puissent se reproduire.</li>
+                <li><strong>Conseils de Prévention :</strong> Nous vous recommandons de traiter simultanément vos animaux par un vétérinaire pour garantir que l'éradication de l'habitat soit totale.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="puces-engagement">
+      <h2 class="diogene-heading">Notre Engagement : Une Tranquillité Retrouvée</h2>
+      
+      <p>AIROBIO s'engage à vous garantir une tranquillité d'esprit retrouvée grâce à des solutions efficaces et respectueuses de l'environnement. Grâce à notre protocole éprouvé et à notre expertise, nous éradiquons les puces durablement et vous conseillons pour éviter une réinfestation.</p>
+      
+      <p><strong>Contactez-nous dès maintenant pour un diagnostic gratuit et une intervention rapide. Les puces n'attendent pas — nous non plus !</strong></p>
+    </section>
+  </section>
+  </main>
+
+  <footer class="site-banner" role="contentinfo" aria-label="Bandeau inférieur">
+    <div class="wrap">
+      <div class="banner-left" aria-hidden="false">
+        <div class="left-item phone">
+          <h4>Téléphone :</h4>
+          <div>05 53 70 33 69<br>06 49 26 22 95</div>
+        </div>
+        <div class="left-item address">
+          <h4>Adresse :</h4>
+          <div>16 Place de la Révolution<br>47300 Villeneuve-sur-Lot</div>
+        </div>
+      </div>
+
+      <div class="banner-center">
+        <a href="home.html" class="footer-logo" aria-label="Accueil">
+          <img src="logo.png" alt="Logo AIROBIO" />
+        </a>
+      </div>
+
+      <div class="banner-right">
+        <h4>Suivez-nous :</h4>
+        <div class="social-links">
+          <a href="https://www.facebook.com/airobio" target="_blank" class="social-btn facebook" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/airobio" target="_blank" class="social-btn instagram" aria-label="Instagram">📷</a>
+        </div>
+        <div class="siret">SIRET : 123 456 789 00012</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script>
+    function setPucesProtocolHeight() {
+      const textElement = document.querySelector('.puces-protocol-grid .diogene-text');
+      const figureElement = document.querySelector('.puces-protocol-figure');
+      if (textElement && figureElement) {
+        const textHeight = textElement.offsetHeight;
+        figureElement.style.minHeight = textHeight + 'px';
+      }
+    }
+
+    window.addEventListener('load', setPucesProtocolHeight);
+    window.addEventListener('resize', setPucesProtocolHeight);
+    document.addEventListener('DOMContentLoaded', () => {
+      setTimeout(setPucesProtocolHeight, 100);
+    });
+  </script>
+</html>

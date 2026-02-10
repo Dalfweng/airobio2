@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Airobio — Traitement des Fourmis</title>
+  <meta name="description" content="Traitement professionnel des fourmis. Éliminez les infestations de fourmis avec AIROBIO.">
+  <link rel="icon" href="logo_web.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <style>
+      .hero {
+      background-image: url('assets/background/fourmis.png');
+      background-size: cover;
+      background-position: center right;
+      position: relative;
+      color: #fff;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg, rgba(12,32,60,0.86) 0%, rgba(12,32,60,0.65) 45%, rgba(12,32,60,0.25) 100%);}
+    .hero-inner{position:relative;z-index:2;display:flex;gap:24px;align-items:center;width:100%;}
+    .hero-content{max-width:640px;padding:64px 20px 64px 40px}
+    .hero-badge{display:inline-block;background:#1fc15a;color:#fff;padding:6px 12px;border-radius:20px;font-weight:700;font-family:cooperative;margin-bottom:18px;letter-spacing: 3px;}
+    .hero-title{font-family:Baron Neue;font-size:75px;line-height:1.02;margin:0 0 25px}
+    .hero-title span{display:block}
+    .hero-title .line-a{margin-bottom:18px}
+    .hero-lead{color:rgba(255,255,255,0.9);margin-bottom:18px}
+    .service-cards{display:flex;gap:18px;margin:-40px 0 40px;padding:0 6px}
+    .card{flex:1;background:#fff;border-radius:8px;padding:20px;box-shadow:0 8px 24px rgba(0,0,0,0.08);color:#071617}
+    .card.alt{background:var(--accent);color:#fff}
+    .card h4{margin:0 0 8px;font-family:cooperative}
+    /* Features row under hero: icons row + labels row */
+    .features-grid{display:flex;flex-direction:column;gap:10px}
+    .features-icons, .features-labels{display:flex;gap:40px;justify-content:space-between;overflow-x:auto}
+    .features-icons{align-items:center}
+    .features-labels{align-items:flex-start}
+    .features-icons .feature-icon{width:64px;height:64px;display:flex;align-items:center;justify-content:center;margin:0 auto}
+    .features-labels .feature-label{flex:1 1 20%;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+    .feature-title{font-family:Open Sans, cooperative;font-weight:600;color:#111;margin-top:6px}
+    .feature-subtitle{font-family:cooperative;font-size:12px;margin-top:6px;text-transform:uppercase;color:#333}
+  </style>
+</head>
+<body>
+  <div class="top-contact" role="banner" aria-label="Contact">
+    <div class="wrap">
+      <a class="contact-btn" href="contact.html">Nous contacter</a>
+    </div>
+  </div>
+
+  <header class="main-nav" role="navigation" aria-label="Navigation principale">
+  <div class="wrap nav-inner">
+      <a class="logo" href="index.html" aria-label="Accueil">
+        <img src="assets/airobio_transparant_color_large.png" alt="Airobio" />
+      </a>
+
+      <button class="menu-toggle" aria-controls="main-menu" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+
+      <nav id="main-menu" class="menu" aria-label="Menu principal">
+        <button class="menu-item" data-dropdown="deratisation" aria-haspopup="true" aria-expanded="false">Dératisation</button>
+        <button class="menu-item" data-dropdown="insectes" aria-haspopup="true" aria-expanded="false">Désinsectisation</button>
+        <button class="menu-item" data-dropdown="nettoyage" aria-haspopup="true" aria-expanded="false">Désinfection | Nettoyage</button>
+        <a class="menu-item" href="quisommenous.html" role="link">📍Qui somme Nous?</a>
+      </nav>
+    </div>
+
+    <div class="dropdown" data-for="nettoyage" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="diogene.html">Diogène et logement insalubre</a>
+        <a href="vitres.html">Vitres</a>
+        <a href="desinfection.html">Désinfection</a>
+        <a href="copro.html">Copropriétés et bureaux</a>
+        <a href="fin_de_chantier.html">Fin de chantiers</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="deratisation" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="souris.html">Souris</a>
+        <a href="rats.html">Rats</a>
+        <a href="taupes.html">Taupes</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="insectes" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="frelons.html">Frelons & Guêpes</a>
+        <a href="punaise_diabolique.html">Punaise diabolique</a>
+        <a href="moustiques.html">Moustique</a>
+        <a href="blattes.html">Blattes &amp; Cafards</a>
+        <a href="punaise_de_lit.html">Punaise de lit</a>
+        <a href="puces.html">Puces</a>
+        <a href="chenilles.html">Chenilles</a>
+        <a href="fourmis.html">Fourmis</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+         <h1 class="hero-title">fourmis</h1>
+         <p class="hero-lead">Les fourmis vous envahissent ? Airobio intervient rapidement et efficacement pour éliminer les fourmis indésirables de votre logement ou de votre entreprise.</p>
+         <a href="contact.html" class="contact-btn">devis offert</a>
+        <a href="tel:+33553703369" class="contact-btn">05 53 70 33 69</a>
+        </div>
+      </div>
+    </section>
+<section class="wrap page-fourmis ">
+    <section class="fourmis-hero page-diogene">
+      <div class="diogene-grid fourmis-grid">
+        <div class="diogene-text fourmis-text">
+          <h2 class="diogene-heading">🐜 LE FLÉAU INVISIBLE : LES FOURMIS NUISIBLES</h2>
+          
+          <p>Les fourmis sont des insectes sociaux fascinants, mais leur présence à l'intérieur des habitations ou des locaux professionnels est synonyme de nuisance, voire de danger. Contrairement à une simple gêne, une infestation de fourmis peut avoir des <strong>conséquences sanitaires et matérielles importantes</strong>. AIROBIO intervient pour identifier l'espèce en cause et éradiquer la colonie à sa source.</p>
+        </div>
+
+        <figure class="diogene-figure fourmis-figure">
+          <img class="fourmis-hero-img" src="assets/fourmis1.png" alt="Fourmis nuisibles" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="fourmis-problems">
+      <h2 class="diogene-heading">🛑POURQUOI LA PRÉSENCE DE FOURMIS EST UN PROBLÈME</h2>
+      
+      <p>Une invasion de fourmis va bien au-delà de la simple file indienne sur le plan de travail. Les risques varient selon l'espèce :</p>
+      
+      <div class="problems-grid">
+        <div class="problem-item">
+          <h3>1. Risques Sanitaires (Contamination)</h3>
+          <p>Les fourmis circulent dans des zones insalubres avant d'accéder à vos garde-manger. Elles contaminent les aliments et peuvent devenir des vecteurs de bactéries et de moisissures. Les espèces comme la <strong>Fourmi Pharaon (Monomorium pharaonis)</strong> sont particulièrement problématiques en milieux hospitaliers et cuisines professionnelles.</p>
+        </div>
+        
+        <div class="problem-item">
+          <h3>2. Dégâts Structurels</h3>
+          <p>La Fourmi Charpentière (Camponotus sp.) ne mange pas le bois, mais creuse des galeries pour y installer ses colonies. Ce comportement fragile les structures en bois (charpentes, poutres, planchers) et peut entraîner des dommages très importants affectant l'intégrité de l'édifice.</p>
+        </div>
+        
+        <div class="problem-item">
+          <h3>3. Problèmes d'Électronique</h3>
+          <p>Certaines espèces attirées par les champs électromagnétiques s'infiltrent dans les circuits électriques, causant des courts-circuits et des pannes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="fourmis-signs page-diogene">
+            <h2 class="diogene-heading">🔍LES SIGNES CLÉS D'UNE INFESTATION PROFONDE</h2>
+                  <p>Si vous observez ces indices, l'aide d'un professionnel est indispensable :</p>
+      <div class="diogene-grid">
+        <figure class="diogene-figure">
+          <img src="assets/fourmis2.png" alt="Protocole traitement fourmis" />
+        </figure>      
+      
+      <ul>
+        <li>
+          <strong>Traînées Régulières :</strong> Des lignes continues de fourmis, souvent entre une source de nourriture (cuisine) et un point d'entrée (mur, fissure).
+        </li>
+        <li>
+          <strong>Présence de Sciure :</strong> Des petits moticules de sciure de bois fins, sans présence de poudre de bois (ce qui les distingue des termites) qui indiquent l'activité des fourmis charpentières creusant leurs galeries.
+        </li>
+        <li>
+          <strong>Fourmis Ailées :</strong> L'apparition soudaine de fourmis volantes (les reproducteurs ailés ou alates) signale l'envol nuptial et la création imminente de nouvelles colonies.
+        </li>
+      </ul>
+      </div>
+    </section>
+
+    <section class="fourmis-protocol page-diogene">
+      <h2 class="diogene-heading">🐜LE PROTOCOLE D'INTERVENTION AIROBIO : CIBLER LE NID</h2>
+      
+      <p>L'éradication des fourmis ne peut être définitive qu'en atteignant et en éliminant la Reine et le Nid. Les produits en spray ou les méthodes naturelles ne font que disperser les ouvrières sans traiter la source du problème. Notre intervention repose sur :</p>
+
+      <div class="diogene-grid reverse">
+        <figure class="diogene-figure">
+          <img src="assets/fourmis3.png" alt="Protocole traitement fourmis" />
+        </figure>
+        <div class="diogene-text">
+          <div class="protocol-steps">
+            <div class="protocol-step">
+              <h3>1. 🔍 Identification de l'Espèce</h3>
+              <p>Cruciale pour adapter le traitement (une fourmi charpentière ne se traite pas comme une fourmi pharaon).</p>
+            </div>
+
+            <div class="protocol-step">
+              <h3>2. 🧴 Gel Appât (Méthode de Choc)</h3>
+              <p>L'application du gel appât professionnel est la technique la plus efficace. Les ouvrières ingèrent l'appât et le ramènent ingérent l'appât et le ramènent à la reine et les larves, garantissant l'élimination de toute la colonie.</p>
+            </div>
+
+            <div class="protocol-step">
+              <h3>3. 📋 Mesures Préventives</h3>
+              <p>Conseils pour sceller les points d'entrée et supprimer les sources d'eau et de nourriture pour prévenir toute récidive.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fourmis-warning">
+      <p><strong>⚠️ Si les fourmis sont devenues les résidentes permanentes de votre intérieur, n'attendez pas que les dégâts structurels ou sanitaires s'aggravent.</strong></p>
+    </section>
+   </section>
+  </main>
+
+  <footer class="site-banner" role="contentinfo" aria-label="Bandeau inférieur">
+    <div class="wrap">
+      <div class="banner-left" aria-hidden="false">
+        <div class="left-item phone">
+          <h4>Téléphone :</h4>
+          <div>05 53 70 33 69<br>06 49 26 22 95</div>
+        </div>
+        <div class="left-item address">
+          <h4>Adresse :</h4>
+          <div>16 Place de la Révolution<br>47300 Villeneuve-sur-Lot</div>
+        </div>
+      </div>
+
+      <div class="banner-center">
+        <a href="home.html" class="footer-logo" aria-label="Accueil">
+          <img src="logo.png" alt="Logo AIROBIO" />
+        </a>
+      </div>
+
+      <div class="banner-right">
+        <h4>Suivez-nous :</h4>
+        <div class="social-links">
+          <a href="https://www.facebook.com/airobio" target="_blank" class="social-btn facebook" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/airobio" target="_blank" class="social-btn instagram" aria-label="Instagram">📷</a>
+        </div>
+        <div class="siret">SIRET : 123 456 789 00012</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script>
+    function setFourmisHeight() {
+      const textElement = document.querySelector('.fourmis-text');
+      const figureElement = document.querySelector('.fourmis-figure');
+      
+      if (textElement && figureElement) {
+        const textHeight = textElement.offsetHeight;
+        figureElement.style.minHeight = textHeight + 'px';
+      }
+    }
+    
+    // Au chargement complet
+    window.addEventListener('load', setFourmisHeight);
+    
+    // Au redimensionnement
+    window.addEventListener('resize', setFourmisHeight);
+    
+    // Avec délai de sécurité
+    document.addEventListener('DOMContentLoaded', function() {
+      setTimeout(setFourmisHeight, 100);
+    });
+  </script>
+</body>
+</html>
+

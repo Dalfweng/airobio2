@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Airobio — Traitement Punaise de Lit</title>
+  <meta name="description" content="Traitement professionnel de la punaise de lit. Éliminez l'infestation avec AIROBIO.">
+  <link rel="icon" href="logo_web.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <style>
+      .hero {
+      background-image: url('assets/background/pdl.png');
+      background-size: cover;
+      background-position: center right;
+      position: relative;
+      color: #fff;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg, rgba(12,32,60,0.86) 0%, rgba(12,32,60,0.65) 45%, rgba(12,32,60,0.25) 100%);}
+    .hero-inner{position:relative;z-index:2;display:flex;gap:24px;align-items:center;width:100%;}
+    .hero-content{max-width:640px;padding:64px 20px 64px 40px}
+    .hero-badge{display:inline-block;background:#1fc15a;color:#fff;padding:6px 12px;border-radius:20px;font-weight:700;font-family:cooperative;margin-bottom:18px;letter-spacing: 3px;}
+    .hero-title{font-family:Baron Neue;font-size:75px;line-height:1.02;margin:0 0 25px}
+    .hero-title span{display:block}
+    .hero-title .line-a{margin-bottom:18px}
+    .hero-lead{color:rgba(255,255,255,0.9);margin-bottom:18px}
+    .service-cards{display:flex;gap:18px;margin:-40px 0 40px;padding:0 6px}
+    .card{flex:1;background:#fff;border-radius:8px;padding:20px;box-shadow:0 8px 24px rgba(0,0,0,0.08);color:#071617}
+    .card.alt{background:var(--accent);color:#fff}
+    .card h4{margin:0 0 8px;font-family:cooperative}
+    /* Features row under hero: icons row + labels row */
+    .features-grid{display:flex;flex-direction:column;gap:10px}
+    .features-icons, .features-labels{display:flex;gap:40px;justify-content:space-between;overflow-x:auto}
+    .features-icons{align-items:center}
+    .features-labels{align-items:flex-start}
+    .features-icons .feature-icon{width:64px;height:64px;display:flex;align-items:center;justify-content:center;margin:0 auto}
+    .features-labels .feature-label{flex:1 1 20%;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+    .feature-title{font-family:Open Sans, cooperative;font-weight:600;color:#111;margin-top:6px}
+    .feature-subtitle{font-family:cooperative;font-size:12px;margin-top:6px;text-transform:uppercase;color:#333}
+  </style>
+</head>
+<body>
+  <div class="top-contact" role="banner" aria-label="Contact">
+    <div class="wrap">
+      <a class="contact-btn" href="contact.html">Nous contacter</a>
+    </div>
+  </div>
+
+  <header class="main-nav" role="navigation" aria-label="Navigation principale">
+    <div class="wrap nav-inner">
+      <a class="logo" href="index.html" aria-label="Accueil">
+        <img src="logo.png" alt="Airobio" />
+      </a>
+
+      <nav class="menu" aria-label="Menu principal">
+        <button class="menu-item" data-dropdown="deratisation" aria-haspopup="true" aria-expanded="false">Dératisation</button>
+        <button class="menu-item" data-dropdown="insectes" aria-haspopup="true" aria-expanded="false">Désinsectisation</button>
+        <button class="menu-item" data-dropdown="nettoyage" aria-haspopup="true" aria-expanded="false">Désinfection | Nettoyage</button>
+        <a class="menu-item" href="quisommenous.html" role="link">📍Qui somme Nous?</a>
+      </nav>
+    </div>
+
+    <div class="dropdown" data-for="nettoyage" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="diogene.html">Diogène et logement insalubre</a>
+        <a href="vitres.html">Vitres</a>
+        <a href="desinfection.html">Désinfection</a>
+        <a href="copro.html">Copropriétés et bureaux</a>
+        <a href="fin_de_chantier.html">Fin de chantiers</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="deratisation" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="souris.html">Souris</a>
+        <a href="rats.html">Rats</a>
+        <a href="taupes.html">Taupes</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="insectes" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="frelons.html">Frelons & Guêpes</a>
+        <a href="punaise_diabolique.html">Punaise diabolique</a>
+        <a href="moustiques.html">Moustique</a>
+        <a href="blattes.html">Blattes &amp; Cafards</a>
+        <a href="punaise_de_lit.html">Punaise de lit</a>
+        <a href="puces.html">Puces</a>
+        <a href="chenilles.html">Chenilles</a>
+        <a href="fourmis.html">Fourmis</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" >
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+         <h1 class="hero-title">punaise de lit</h1>
+         <p class="hero-lead">Les punaises de lit vous envahissent ? Airobio intervient rapidement et efficacement pour éliminer ces parasites indésirables de votre logement ou de votre entreprise.</p>
+         <a href="contact.html" class="contact-btn">Demander un devis</a>
+        <a href="tel:+33553703369" class="contact-btn">05 53 70 33 69</a>
+        </div>
+      </div>
+    </section>
+  <section class="wrap page-punaise-lit">
+    <section class="punaise-hero">
+      <div class="diogene-grid page-diogene">
+        <div class="diogene-text">
+          <h2 class="diogene-heading">🩸 PUNAISES DE LIT : LE FLÉAU INVISIBLE QUI PRIVE DE SOMMEIL</h2>
+          
+          <p>La Punaise de Lit (Cimex lectularius) est un parasite externe qui se nourrit exclusivement de sang humain, principalement la nuit pendant le sommeil. Sa résurgence depuis quelques années en fait un enjeu sanitaire et social majeur. Ces insectes sont de petite taille (4 à 7 mm à l'âge adulte), de la taille d'un pépin de pomme), extrêmement discrets et se cachent dans les matelas, sommiers, draps, vêtements. Une infestation s'installe, les punaises se multiplient rapidement, transformant les chambres à coucher et les zones de repos en un véritable foyer d'infestation via un échange.</p>
+        </div>
+
+        <figure class="diogene-figure">
+          <img src="assets/puces2.png" alt="Punaise de lit" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="punaise-signs page-diogene">
+      <h2 class="diogene-heading">🔍 LES SIGNES INFAILLIBLES D'UNE INFESTATION</h2>
+      
+      <p>L'identification précoce est cruciale pour limiter l'étendue de l'infestation. Soyez vigilants à ces signes, souvent concentrés autour du lit et des zones de sommeil :</p>
+      
+      <ul class="signs-list">
+        <li><strong>Piqûres en Rang d'Oignons :</strong> Petites boursouflures rouges et irritantes formant une ligne. Elles sont généralement en grappe en rangée, espacées d'un doigt (écart caractéristique des piqûres de punaise). La piqûre est indolore à l'instant du souris mais irrite peu après.</li>
+        <li><strong>Traces de Sang ou de Matière Fécale :</strong> De petites taches noires ou de 1-3 mm sur les draps, les coutures ou le matelas. De l'effectivement des punaises pendant le sommeil.</li>
+        <li><strong>Présence Physique :</strong> Observation de petites bêtes blanchâtres (de la taille d'une tête d'épingle) dans les fissures ou les coutures.</li>
+        <li><strong>Odeur :</strong> En cas d'infestation sévère, une odeur douceâtre et musquée, due aux phéromones des punaises, peut être perceptible.</li>
+      </ul>
+    </section>
+
+    <section class="punaise-protocol page-diogene">
+      <h2 class="diogene-heading">🔴 LE PROTOCOLE D'ÉRADICATION AIROBIO : L'EXPERTISE BIOCIDE ET THERMIQUE</h2>
+      
+      <p>Lutter contre les punaises de lit est complexe car elles sont devenues résistantes à nombreux insecticides grand public et leurs œufs sont particulièrement difficiles à détruire. AIROBIO privilégie une approche intégrée, combinant les techniques les plus efficaces et les plus sûres.</p>
+
+      <div class="diogene-grid reverse">
+        <figure class="diogene-figure">
+          <img src="assets/puces3.png" alt="Punaise de lit traitement" />
+        </figure>
+
+        <div class="diogene-text">
+          <div class="protocol-steps">
+            <div class="protocol-step">
+              <h3>1. 🔍 Inspection et Préparation</h3>
+              <ul>
+                <li><strong>Diagnostic Précis :</strong> Inspection visuelle minutieuse (si nécessaire, utilisation de détecteurs canins) pour localiser tous les foyers, cachettes des punaises dans les matelas, les tableaux, les prises électriques.</li>
+                <li><strong>Préparation :</strong> Établissement d'un protocole de préparation rigoureux pour le client (lavage du linge à 60°C, mise sous sac hermétique des objets).</li>
+              </ul>
+            </div>
+
+            <div class="protocol-step">
+              <h3>2. 🔥 Traitements Thermiques (Chaleur Sèche)</h3>
+              <p>Mise en circulation d'air chaud à très haute température (supérieure à 100°C) pour une éradication écologique et immédiate des punaises, de leurs larves, nymphes et œufs par choc thermique. Les produits chimiques sont déconseillés.</p>
+            </div>
+
+            <div class="protocol-step">
+              <h3>3. 🧪 Traitements Chimiques (Biocides de Choc et Rémanents)</h3>
+              <p>La combinaison optimale pour une efficacité maximale et des zones inaccessibles :</p>
+              <ul>
+                <li><strong>Application d'insecticides professionnels homologués</strong> et marins par les techniciens CERTIBIOCIDE dans les zones identifiées comme foyers d'infestation.</li>
+                <li><strong>Utilisation de produits à effet choc pour tuer rapidement,</strong> et produits à effet rémanent pour contenir les punaises sortant de leur cachette pendant les semaines de suivi.</li>
+              </ul>
+            </div>
+
+            <div class="protocol-step">
+              <h3>4. ✅ Suivi et Garantie</h3>
+              <ul>
+                <li>Un minimum de deux passages de traitement (à 10 ou 15 jours d'intervalle) est nécessaire pour éradiquer les punaises issues des œufs éclos après première intervention.</li>
+                <li>AIROBIO assure un suivi rigoureux pour garantir l'éradication totale et vous fournit un rapport d'intervention détaillé.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </section>
+  </main>
+
+  <footer class="site-banner" role="contentinfo" aria-label="Bandeau inférieur">
+    <div class="wrap">
+      <div class="banner-left">
+        <div class="left-item phone">
+          <h4>Téléphone :</h4>
+          <div>05 53 70 33 69<br>06 49 26 22 95</div>
+        </div>
+      </div>
+
+      <div class="banner-center">
+        <a href="/" class="footer-logo" aria-label="AIROBIO — Accueil">
+          <img src="logo.png" alt="AIROBIO">
+        </a>
+      </div>
+
+      <div class="banner-right">
+        <div class="social-links">
+          <a href="#" class="social-btn facebook">Facebook</a>
+          <a href="#" class="social-btn instagram">Instagram</a>
+        </div>
+        <div class="siret">SIRET : 507 648 418 00022</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+

@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Airobio — Accueil</title>
+  <meta name="description" content="Airobio — prestations de dératisation, désinsectisation et désinfection.">
+  <link rel="icon" href="logo_web.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero {
+      background-image: url('assets/agency-interior.jpg');
+      background-size: cover;
+      background-position: center right;
+      position: relative;
+      color: #fff;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .hero::before{
+      content:"";
+      position:absolute;inset:0;background:linear-gradient(90deg, rgba(12,32,60,0.86) 0%, rgba(12,32,60,0.65) 45%, rgba(12,32,60,0.25) 100%);
+    }
+    .hero-inner{position:relative;z-index:2;display:flex;gap:24px;align-items:center;width:100%;}
+    .hero-content{max-width:640px;padding:64px 20px 64px 40px}
+    .hero-badge{display:inline-block;background:#1fc15a;color:#fff;padding:6px 12px;border-radius:20px;font-weight:700;font-family:cooperative;margin-bottom:18px;letter-spacing: 3px;}
+    .hero-title{font-family:Baron Neue;font-size:48px;line-height:1.02;margin:0 0 25px}
+    .hero-title span{display:block}
+    .hero-title .line-a{margin-bottom:18px}
+    .hero-lead{color:rgba(255,255,255,0.9);margin-bottom:18px}
+    .service-cards{display:flex;gap:18px;margin:-40px 0 40px;padding:0 6px}
+    .card{flex:1;background:#fff;border-radius:8px;padding:20px;box-shadow:0 8px 24px rgba(0,0,0,0.08);color:#071617}
+    .card.alt{background:var(--accent);color:#fff}
+    .card h4{margin:0 0 8px;font-family:cooperative}
+    /* Features row under hero: icons row + labels row */
+    .features-grid{display:flex;flex-direction:column;gap:10px}
+    .features-icons, .features-labels{display:flex;gap:40px;justify-content:space-between;overflow-x:auto}
+    .features-icons{align-items:center}
+    .features-labels{align-items:flex-start}
+    .features-icons .feature-icon{width:64px;height:64px;display:flex;align-items:center;justify-content:center;margin:0 auto}
+    .features-labels .feature-label{flex:1 1 20%;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+    .feature-title{font-family:Open Sans, cooperative;font-weight:600;color:#111;margin-top:6px}
+    .feature-subtitle{font-family:cooperative;font-size:12px;margin-top:6px;text-transform:uppercase;color:#333}
+    @media (max-width:900px){
+      .features-icons, .features-labels{flex-direction:column;gap:12px;align-items:center}
+      .features-labels .feature-label{width:100%}
+    }
+    @media (max-width:900px){ .hero{min-height:360px}.hero-title{font-size:28px}.service-cards{flex-direction:column;margin-top:18px} }
+    /* Services grid (replaces boutique section) */
+    .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:start;padding:24px 0}
+    .service-card{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 8px 18px rgba(0,0,0,0.06);display:flex;flex-direction:column}
+    .service-figure{height:160px;background-size:cover;background-position:center;border-bottom:6px solid transparent}
+    .service-body{padding:14px 16px;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+    .service-title{font-weight:800;font-family:cooperative;text-transform:uppercase;font-size:25px;color:#071617}
+    .service-badge{position:relative;margin-top:10px;align-self:flex-end;width:50px;height:50px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;padding:8px}
+    .service-badge img{width:100%;height:100%;object-fit:contain;max-width:44px;max-height:44px}
+    .service-card-link{text-decoration:none;color:inherit;display:block;transition:all 0.25s ease}
+    .service-card-link:hover .service-card{box-shadow:0 12px 28px rgba(0,0,0,0.12);transform:translateY(-4px)}
+    @media (max-width:1200px){.services-grid{grid-template-columns:repeat(3,1fr)}}
+    @media (max-width:900px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:560px){.services-grid{grid-template-columns:repeat(1,1fr)}}
+  </style>
+</head>
+<body>
+  <div class="top-contact" role="banner" aria-label="Contact">
+    <div class="wrap">
+      <a class="contact-btn" href="contact.html">Nous contacter</a>
+    </div>
+  </div>
+
+  <header class="main-nav" role="navigation" aria-label="Navigation principale">
+    <div class="wrap nav-inner">
+      <a class="logo" href="index.html" aria-label="Accueil">
+        <img src="assets/airobio_transparant_color_large.png" alt="Airobio" />
+      </a>
+
+      <button class="menu-toggle" aria-controls="main-menu" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+
+      <nav id="main-menu" class="menu" aria-label="Menu principal">
+        <button class="menu-item" data-dropdown="deratisation" aria-haspopup="true" aria-expanded="false">Dératisation</button>
+        <button class="menu-item" data-dropdown="insectes" aria-haspopup="true" aria-expanded="false">Désinsectisation</button>
+        <button class="menu-item" data-dropdown="nettoyage" aria-haspopup="true" aria-expanded="false">Désinfection | Nettoyage</button>
+        <a class="menu-item" href="quisommenous.html" role="link">📍Qui somme Nous?</a>
+      </nav>
+    </div>
+
+    <div class="dropdown" data-for="nettoyage" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="diogene.html">Diogène et logement insalubre</a>
+        <a href="vitres.html">Vitres</a>
+        <a href="desinfection.html">Désinfection</a>
+        <a href="copro.html">Copropriétés et bureaux</a>
+        <a href="fin_de_chantier.html">Fin de chantiers</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="deratisation" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="souris.html">Souris</a>
+        <a href="rats.html">Rats</a>
+        <a href="taupes.html">Taupes</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="insectes" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="frelons.html">Frelons & Guêpes</a>
+        <a href="punaise_diabolique.html">Punaise diabolique</a>
+        <a href="moustiques.html">Moustique</a>
+        <a href="blattes.html">Blattes &amp; Cafards</a>
+        <a href="punaise_de_lit.html">Punaise de lit</a>
+        <a href="puces.html">Puces</a>
+        <a href="chenilles.html">Chenilles</a>
+        <a href="fourmis.html">Fourmis</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+          <span class="hero-badge">LES EXPERTS EN EXTERMINATION</span>
+          <h1 class="hero-title">
+            <span class="line-a">votre expert en 3D :</span>
+            <span class="line-b">Dératisation,</span>
+            <span class="line-c">Désinsectisation,</span>
+            <span class="line-d">Désinfection</span>
+          </h1>
+          <p class="hero-lead">Airobio votre partenaire local pour éliminer définitivement les rongeurs indésirables. Notre équipe d’experts intervient dans tout Lot-et-Garonne avec une solution rapide et efficace. Bénéficiez d’un devis offert et d’une réponse sous 48h.</p>
+          <a href="contact.html" class="contact-btn">devis offert</a>
+          <a href="tel:+33553703369" class="contact-btn">05 53 70 33 69</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" aria-label="Avantages">
+      <div class="wrap features-grid">
+        <div class="features-icons">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="48" height="32" viewBox="0 0 48 32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Drapeau français"><rect width="16" height="32" x="0" fill="#2E5AA0"/><rect width="16" height="32" x="16" fill="#FFFFFF"/><rect width="16" height="32" x="32" fill="#E63946"/></svg>
+          </div>
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.2" stroke="#4f8087" stroke-width="1.6" fill="#4f8087"/><path d="M4 20c0-3.3 2.7-6 6-6h4c3.3 0 6 2.7 6 6" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 10.5L12 4l9 6.5" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21V13h6v8" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 12h14v6H1z" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 12h3l3 3v3" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18.5" r="1.5" fill="#4f8087"/><circle cx="18.5" cy="18.5" r="1.5" fill="#4f8087"/></svg>
+          </div>
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 21s7-4.5 7-10a7 7 0 10-14 0c0 5.5 7 10 7 10z" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#4f8087"/><circle cx="12" cy="11" r="2.2" fill="#fff"/></svg>
+          </div>
+        </div>
+
+        <div class="features-labels">
+          <div class="feature-label"><div class="feature-title">Experts agréés et certifiés Certibiocide</div></div>
+          <div class="feature-label"><div class="feature-title">Formule personnalisée</div></div>
+          <div class="feature-label"><div class="feature-title">Traitement efficace &amp; durable</div></div>
+          <div class="feature-label"><div class="feature-title">Intervention rapide</div></div>
+          <div class="feature-label"><div class="feature-title">Technicien local à votre service</div></div>
+        </div>
+        
+        <!-- Mobile paired features: shown only on small screens -->
+        <div class="features-mobile" aria-hidden="true">
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="20" viewBox="0 0 48 32" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Drapeau français"><rect width="16" height="32" x="0" fill="#2E5AA0"/><rect width="16" height="32" x="16" fill="#FFFFFF"/><rect width="16" height="32" x="32" fill="#E63946"/></svg>
+            </div>
+            <div class="feature-title">Experts agréés et certifiés Certibiocide</div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.2" stroke="#4f8087" stroke-width="1.6" fill="#4f8087"/><path d="M4 20c0-3.3 2.7-6 6-6h4c3.3 0 6 2.7 6 6" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="feature-title">Formule personnalisée</div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 10.5L12 4l9 6.5" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21V13h6v8" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="feature-title">Traitement efficace &amp; durable</div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 12h14v6H1z" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 12h3l3 3v3" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18.5" r="1.5" fill="#4f8087"/><circle cx="18.5" cy="18.5" r="1.5" fill="#4f8087"/></svg>
+            </div>
+            <div class="feature-title">Intervention rapide</div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 21s7-4.5 7-10a7 7 0 10-14 0c0 5.5 7 10 7 10z" stroke="#4f8087" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#4f8087"/><circle cx="12" cy="11" r="2.2" fill="#fff"/></svg>
+            </div>
+            <div class="feature-title">Technicien local à votre service</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="services" aria-label="Nos services">
+      <div class="wrap">
+        <h2 class="boutique-title">La qualité du service est notre garantie</h2>
+        <p class="boutique-lead">Nous proposons une large gamme de services de lutte antiparasitaire adaptés aux clients résidentiels, commerciaux et industriels. Que le travail soit important ou minime, nous pouvons nous débarrasser de ces parasites.</p>
+
+        <div class="services-grid">
+          <a href="rats.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/derat.png')"></div>
+              <div class="service-body">
+                <div class="service-title">Dératisation</div>
+                <div class="service-badge"><img src="assets/svg/rat.svg" alt="Dératisation"></div>
+              </div>
+            </article>
+          </a>
+
+          <a href="blattes.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/cafards.png')"></div>
+              <div class="service-body">
+                <div class="service-title">Blattes</div>
+                <div class="service-badge"><img src="assets/svg/cafard.svg" alt="Cafards"></div>
+              </div>
+            </article>
+          </a>
+
+          <a href="punaise_de_lit.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/puce.jpg')"></div>
+              <div class="service-body">
+                <div class="service-title">Punaises de lit</div>
+                <div class="service-badge"><img src="assets/svg/punaise.svg" alt="Punaises de lit"></div>
+              </div>
+            </article>
+          </a>
+
+          <a href="chenilles.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/chenillespro.png')"></div>
+              <div class="service-body">
+                <div class="service-title">Chenilles processionnaires</div>
+                <div class="service-badge"><img src="assets/svg/chenille.svg" alt="Chenilles"></div>
+              </div>
+            </article>
+          </a>
+
+          <a href="fourmis.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/fourmis.png')"></div>
+              <div class="service-body">
+                <div class="service-title">Fourmis</div>
+                <div class="service-badge"><img src="assets/svg/fourmi.svg" alt="Fourmis"></div>
+              </div>
+            </article>
+          </a>
+
+          <a href="taupes.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/taupes.png')"></div>
+              <div class="service-body">
+                <div class="service-title">Taupes</div>
+                <div class="service-badge"><img src="assets/svg/taupe.svg" alt="Taupes"></div>
+              </div>
+            </article>
+          </a>
+
+          <a href="moustiques.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/moustiques.png')"></div>
+              <div class="service-body">
+                <div class="service-title">Moustiques</div>
+                <div class="service-badge"><img src="assets/svg/moustique.svg" alt="Moustiques"></div>
+              </div>
+            </article>
+          </a>
+
+          <a href="punaise_diabolique.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/punaisedaib.png')"></div>
+              <div class="service-body">
+                <div class="service-title">Punaise Diaboliques</div>
+                <div class="service-badge"><img src="assets/svg/punaise-diabolique.svg" alt="Punaise Diaboliques"></div>
+              </div>
+            </article>
+          </a>
+
+          <a href="frelons.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/frelon.png')"></div>
+              <div class="service-body">
+                <div class="service-title">Guêpes et Frelons</div>
+                <div class="service-badge"><img src="assets/svg/frelon.svg" alt="Guêpes et Frelons"></div>
+              </div>
+            </article>
+          </a>
+
+          <a href="vitres.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/vitres.png')"></div>
+              <div class="service-body">
+                <div class="service-title">Vitres</div>
+                <div class="service-badge"><img src="assets/svg/vitre.svg" alt="Vitres"></div>
+              </div>
+            </article>
+          </a>
+
+          <a href="desinfection.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/desinfect.png')"></div>
+              <div class="service-body">
+                <div class="service-title">Désinfection</div>
+                <div class="service-badge"><img src="assets/svg/desinfection.svg" alt="Désinfection"></div>
+              </div>
+            </article>
+          </a>
+
+          <a href="diogene.html" class="service-card-link">
+            <article class="service-card">
+              <div class="service-figure" style="background-image:url('assets/diogene.png')"></div>
+              <div class="service-body">
+                <div class="service-title">Syndrome de Diogène</div>
+                <div class="service-badge"><img src="assets/svg/diogene.svg" alt="Syndrome de Diogène"></div>
+              </div>
+            </article>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-banner" role="contentinfo" aria-label="Bandeau inférieur">
+    <div class="wrap">
+      <div class="banner-left" aria-hidden="false">
+        <div class="left-item phone">
+          <h4>Téléphone :</h4>
+          <div>05 53 70 33 69<br>06 49 26 22 95</div>
+        </div>
+        <div class="left-item address">
+          <h4>Adresse :</h4>
+          <div>16 place de la révolution,<br>47300 Villeneuve‑sur‑Lot</div>
+        </div>
+      </div>
+
+      <div class="banner-center" aria-hidden="false">
+        <a href="/" class="footer-logo" aria-label="AIROBIO — Accueil">
+          <img src="logo.png" alt="AIROBIO">
+        </a>
+      </div>
+
+      <div class="banner-right" aria-hidden="false">
+        <div class="social">
+          <h4>Nos réseaux sociaux :</h4>
+          <div class="social-links">
+            <a href="#" class="social-btn facebook" aria-label="Facebook">Facebook</a>
+            <a href="#" class="social-btn instagram" aria-label="Instagram">Instagram</a>
+          </div>
+        </div>
+        <div class="siret">SIRET : 507 648 418 00022</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Airobio — Destruction des Frelons</title>
+  <meta name="description" content="Destruction professionnelle des frelons et guêpes. Protégez-vous avec AIROBIO.">
+  <link rel="icon" href="logo_web.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <style>
+      .hero {
+      background-image: url('assets/background/frelon.png');
+      background-size: cover;
+      background-position: center right;
+      position: relative;
+      color: #fff;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg, rgba(12,32,60,0.86) 0%, rgba(12,32,60,0.65) 45%, rgba(12,32,60,0.25) 100%);}
+    .hero-inner{position:relative;z-index:2;display:flex;gap:24px;align-items:center;width:100%;}
+    .hero-content{max-width:640px;padding:64px 20px 64px 40px}
+    .hero-badge{display:inline-block;background:#1fc15a;color:#fff;padding:6px 12px;border-radius:20px;font-weight:700;font-family:cooperative;margin-bottom:18px;letter-spacing: 3px;}
+    .hero-title{font-family:Baron Neue;font-size:75px;line-height:1.02;margin:0 0 25px}
+    .hero-title span{display:block}
+    .hero-title .line-a{margin-bottom:18px}
+    .hero-lead{color:rgba(255,255,255,0.9);margin-bottom:18px}
+    .service-cards{display:flex;gap:18px;margin:-40px 0 40px;padding:0 6px}
+    .card{flex:1;background:#fff;border-radius:8px;padding:20px;box-shadow:0 8px 24px rgba(0,0,0,0.08);color:#071617}
+    .card.alt{background:var(--accent);color:#fff}
+    .card h4{margin:0 0 8px;font-family:cooperative}
+    /* Features row under hero: icons row + labels row */
+    .features-grid{display:flex;flex-direction:column;gap:10px}
+    .features-icons, .features-labels{display:flex;gap:40px;justify-content:space-between;overflow-x:auto}
+    .features-icons{align-items:center}
+    .features-labels{align-items:flex-start}
+    .features-icons .feature-icon{width:64px;height:64px;display:flex;align-items:center;justify-content:center;margin:0 auto}
+    .features-labels .feature-label{flex:1 1 20%;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+    .feature-title{font-family:Open Sans, cooperative;font-weight:600;color:#111;margin-top:6px}
+    .feature-subtitle{font-family:cooperative;font-size:12px;margin-top:6px;text-transform:uppercase;color:#333}
+  </style>
+</head>
+<body>
+  <div class="top-contact" role="banner" aria-label="Contact">
+    <div class="wrap">
+      <a class="contact-btn" href="contact.html">Nous contacter</a>
+    </div>
+  </div>
+
+  <header class="main-nav" role="navigation" aria-label="Navigation principale">
+  <div class="wrap nav-inner">
+      <a class="logo" href="index.html" aria-label="Accueil">
+        <img src="assets/airobio_transparant_color_large.png" alt="Airobio" />
+      </a>
+
+      <button class="menu-toggle" aria-controls="main-menu" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+
+      <nav id="main-menu" class="menu" aria-label="Menu principal">
+        <button class="menu-item" data-dropdown="deratisation" aria-haspopup="true" aria-expanded="false">Dératisation</button>
+        <button class="menu-item" data-dropdown="insectes" aria-haspopup="true" aria-expanded="false">Désinsectisation</button>
+        <button class="menu-item" data-dropdown="nettoyage" aria-haspopup="true" aria-expanded="false">Désinfection | Nettoyage</button>
+        <a class="menu-item" href="quisommenous.html" role="link">📍Qui somme Nous?</a>
+      </nav>
+    </div>
+
+    <div class="dropdown" data-for="nettoyage" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="diogene.html">Diogène et logement insalubre</a>
+        <a href="vitres.html">Vitres</a>
+        <a href="desinfection.html">Désinfection</a>
+        <a href="copro.html">Copropriétés et bureaux</a>
+        <a href="fin_de_chantier.html">Fin de chantiers</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="deratisation" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="souris.html">Souris</a>
+        <a href="rats.html">Rats</a>
+        <a href="taupes.html">Taupes</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="insectes" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="frelons.html">Frelons & Guêpes</a>
+        <a href="punaise_diabolique.html">Punaise diabolique</a>
+        <a href="moustiques.html">Moustique</a>
+        <a href="blattes.html">Blattes &amp; Cafards</a>
+        <a href="punaise_de_lit.html">Punaise de lit</a>
+        <a href="puces.html">Puces</a>
+        <a href="chenilles.html">Chenilles</a>
+        <a href="fourmis.html">Fourmis</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+         <h1 class="hero-title">les frelons et les guêpes</h1>
+         <p class="hero-lead">Les frelons et guêpes vous envahissent ? Airobio intervient rapidement et efficacement pour éliminer ces parasites indésirables de votre logement ou de votre entreprise.</p>
+         <a href="contact.html" class="contact-btn">devis offert</a>
+        <a href="tel:+33553703369" class="contact-btn">05 53 70 33 69</a>
+        </div>
+      </div>
+    </section>
+<section class="wrap page-frelons">
+    <section class="frelons-hero page-diogene">
+      <div class="diogene-grid">
+        <div class="diogene-text">
+          <h2 class="diogene-heading">🐝 DESTRUCTION PROFESSIONNELLE DES NIDS DE FRELONS ET GUÊPES</h2>
+          
+          <p>Les frelons et les guêpes ne sont pas de simples nuisances estivales. Lorsqu'un nid s'installe près de votre habitation, votre terrasse, votre jardin ou votre lieu de travail, c'est un <strong>risque immédiat et sérieux</strong> pour vous et votre famille. Les piqûres, en particulier pour les personnes allergiques et les enfants, peuvent être graves voire mortelles. Les nids actifs ne disparaissent pas naturellement et leur destruction exige l'intervention d'un professionnel qualifié.</p>
+        </div>
+
+        <figure class="diogene-figure">
+          <img src="assets/frelons1.png" alt="Destruction nid frelons guêpes" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="frelons-danger">
+      <h2 class="diogene-heading">⚠️ LES RISQUES MAJEURS DES FRELONS ET GUÊPES</h2>
+      
+      <p>Les frelons asiatiques et les guêpes communes représentent une menace croissante en France et en Europe :</p>
+      
+      <div class="problems-grid">
+        <div class="problem-item">
+          <h3>Piqûres et Allergies Graves</h3>
+          <p>Un frelon peut piquer plusieurs fois sans laisser son dard (contrairement aux abeilles). Pour les personnes allergiques, une piqûre peut déclencher un choc anaphylactique fatal. Les enfants sont particulièrement vulnérables.</p>
+        </div>
+        
+        <div class="problem-item">
+          <h3>Frelon Asiatique : Prédateur d'Abeilles</h3>
+          <p>Le frelon asiatique (Vespa velutina) est un danger pour les abeilles domestiques et sauvages. Il décime les ruches, menaçant la biodiversité et la pollinisation des cultures.</p>
+        </div>
+        
+        <div class="problem-item">
+          <h3>Propagation Rapide</h3>
+          <p>Un nid peut accueillir des centaines voir des milliers de frelons en été, et les nids secondaires apparaissent rapidement en fin de saison. Une infestation peut doubler en quelques semaines.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="frelons-solution page-diogene">
+      <h2 class="diogene-heading">🛡️ Destruction de Nids : L'Intervention Sécurisée AIROBIO</h2>
+      
+      <p>La destruction d'un nid de frelons ou de guêpes ne doit jamais être tentée par un particulier. C'est dangereux et souvent inefficace. AIROBIO propose une intervention complète :</p>
+
+      <div class="diogene-grid reverse">
+        <figure class="diogene-figure">
+          <img src="assets/41.png" alt="Technicien destruction frelons" />
+        </figure>
+        <div class="diogene-text">
+          <div class="protocol-steps">
+            <div class="protocol-step">
+              <h3>1. Diagnostic et Sécurisation</h3>
+              <p>Identification précise de l'espèce et de l'emplacement du nid. Mise en place d'un périmètre de sécurité.</p>
+            </div>
+
+            <div class="protocol-step">
+              <h3>2.Intervention en Équipement Spécialisé</h3>
+              <p>Nos techniciens portent une combinaison de protection intégrale adaptée à la dangerosité des hyménoptères, y compris pour le frelon asiatique.</p>
+            </div>
+
+            <div class="protocol-step">
+              <h3>3.Traitement Biocide Ciblé</h3>
+              <p>Application d'un insecticide spécifique et à rémanence, directement dans le nid, souvent par poudrage ou nébulisation.</p>
+            </div>
+
+            <div class="protocol-step">
+              <h3>4.Neutralisation et Retrait</h3>
+              <p>Une fois la colonie neutralisée, le nid est retiré si possible (selon l'emplacement et la réglementation locale) et l'accès est sécurisé pour éviter une nouvelle installation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="frelons-warning">
+      <h2 class="diogene-heading">🚨 NE LAISSEZ PAS LE TEMPS AU PROBLÈME DE S'AGGRAVER</h2>
+      
+      <p>Un nid détecté au printemps (petit, 10-20 cm) est beaucoup plus facile et moins coûteux à traiter qu'un nid d'été ou d'automne (50 cm ou plus, plusieurs milliers de frelons).</p>
+
+      <p><strong>Symptômes d'alerte :</strong> Présence soudaine de frelons/guêpes à proximité, nid visible dans un arbre ou une structure, bourdonnements suspects.</p>
+
+      <p class="warning-closing"><strong>Contactez nous immédiatement pour une évaluation et une intervention de destruction sécurisée.</strong></p>
+    </section>
+  </section>
+  </main>
+
+  <footer class="site-banner" role="contentinfo" aria-label="Bandeau inférieur">
+    <div class="wrap">
+      <div class="banner-left" aria-hidden="false">
+        <div class="left-item phone">
+          <h4>Téléphone :</h4>
+          <div>05 53 70 33 69<br>06 49 26 22 95</div>
+        </div>
+        <div class="left-item address">
+          <h4>Adresse :</h4>
+          <div>16 Place de la Révolution<br>47300 Villeneuve-sur-Lot</div>
+        </div>
+      </div>
+
+      <div class="banner-center">
+        <a href="home.html" class="footer-logo" aria-label="Accueil">
+          <img src="logo.png" alt="Logo AIROBIO" />
+        </a>
+      </div>
+
+      <div class="banner-right">
+        <h4>Suivez-nous :</h4>
+        <div class="social-links">
+          <a href="https://www.facebook.com/airobio" target="_blank" class="social-btn facebook" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/airobio" target="_blank" class="social-btn instagram" aria-label="Instagram">📷</a>
+        </div>
+        <div class="siret">SIRET : 123 456 789 00012</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+

@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Airobio — Diogène</title>
+  <meta name="description" content="Airobio — Diogène et logements insalubres.">
+  <link rel="icon" href="logo_web.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <style>
+      .hero {
+      background-image: url('assets/background/diogene.png');
+      background-size: cover;
+      background-position: center right;
+      position: relative;
+      color: #fff;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg, rgba(12,32,60,0.86) 0%, rgba(12,32,60,0.65) 45%, rgba(12,32,60,0.25) 100%);}
+    .hero-inner{position:relative;z-index:2;display:flex;gap:24px;align-items:center;width:100%;}
+    .hero-content{max-width:640px;padding:64px 20px 64px 40px}
+    .hero-badge{display:inline-block;background:#1fc15a;color:#fff;padding:6px 12px;border-radius:20px;font-weight:700;font-family:cooperative;margin-bottom:18px;letter-spacing: 3px;}
+    .hero-title{font-family:Baron Neue;font-size:75px;line-height:1.02;margin:0 0 25px}
+    .hero-title span{display:block}
+    .hero-title .line-a{margin-bottom:18px}
+    .hero-lead{color:rgba(255,255,255,0.9);margin-bottom:18px}
+    .service-cards{display:flex;gap:18px;margin:-40px 0 40px;padding:0 6px}
+    .card{flex:1;background:#fff;border-radius:8px;padding:20px;box-shadow:0 8px 24px rgba(0,0,0,0.08);color:#071617}
+    .card.alt{background:var(--accent);color:#fff}
+    .card h4{margin:0 0 8px;font-family:cooperative}
+    /* Features row under hero: icons row + labels row */
+    .features-grid{display:flex;flex-direction:column;gap:10px}
+    .features-icons, .features-labels{display:flex;gap:40px;justify-content:space-between;overflow-x:auto}
+    .features-icons{align-items:center}
+    .features-labels{align-items:flex-start}
+    .features-icons .feature-icon{width:64px;height:64px;display:flex;align-items:center;justify-content:center;margin:0 auto}
+    .features-labels .feature-label{flex:1 1 20%;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center}
+    .feature-title{font-family:Open Sans, cooperative;font-weight:600;color:#111;margin-top:6px}
+    .feature-subtitle{font-family:cooperative;font-size:12px;margin-top:6px;text-transform:uppercase;color:#333}
+    /* Encadrement gris pour la page Diogène */
+    .page-diogene{background-color: #1e7e8e54;padding:32px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.04);margin-bottom:32px}
+    .page-diogene .diogene-grid{gap:28px;align-items:start}
+    @media (max-width:800px){
+      .page-diogene{padding:20px}
+      .page-diogene .diogene-grid{flex-direction:column;gap:18px}
+    }
+    /* Tableau AIROBIO étapes */
+    .airobio-table-wrap{overflow-x:auto;margin-top:12px}
+    .airobio-table{width:100%;border-collapse:collapse;min-width:680px}
+    .airobio-table th, .airobio-table td{padding:12px 14px;border:1px solid rgba(0,0,0,0.06);vertical-align:top}
+    .airobio-table th{background:var(--accent);color:#fff;text-align:left;font-weight:700}
+    .airobio-table tbody tr:nth-child(odd){background:#fafafa}
+    @media (max-width:720px){.airobio-table{min-width:520px}.airobio-table th,.airobio-table td{padding:10px}}
+  </style>
+</head>
+<body>
+  <div class="top-contact" role="banner" aria-label="Contact">
+    <div class="wrap">
+      <a class="contact-btn" href="contact.html">Nous contacter</a>
+    </div>
+  </div>
+
+  <header class="main-nav" role="navigation" aria-label="Navigation principale">
+  <div class="wrap nav-inner">
+      <a class="logo" href="index.html" aria-label="Accueil">
+        <img src="assets/airobio_transparant_color_large.png" alt="Airobio" />
+      </a>
+
+      <button class="menu-toggle" aria-controls="main-menu" aria-expanded="false" aria-label="Ouvrir le menu">☰</button>
+
+      <nav id="main-menu" class="menu" aria-label="Menu principal">
+        <button class="menu-item" data-dropdown="deratisation" aria-haspopup="true" aria-expanded="false">Dératisation</button>
+        <button class="menu-item" data-dropdown="insectes" aria-haspopup="true" aria-expanded="false">Désinsectisation</button>
+        <button class="menu-item" data-dropdown="nettoyage" aria-haspopup="true" aria-expanded="false">Désinfection | Nettoyage</button>
+        <a class="menu-item" href="quisommenous.html" role="link">📍Qui somme Nous?</a>
+      </nav>
+    </div>
+
+    <div class="dropdown" data-for="nettoyage" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="diogene.html">Diogène et logement insalubre</a>
+        <a href="vitres.html">Vitres</a>
+        <a href="desinfection.html">Désinfection</a>
+        <a href="copro.html">Copropriétés et bureaux</a>
+        <a href="fin_de_chantier.html">Fin de chantiers</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="deratisation" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="souris.html">Souris</a>
+        <a href="rats.html">Rats</a>
+        <a href="taupes.html">Taupes</a>
+      </div>
+    </div>
+
+    <div class="dropdown" data-for="insectes" aria-hidden="true">
+      <div class="dropdown-inner wrap">
+        <a href="frelons.html">Frelons & Guêpes</a>
+        <a href="punaise_diabolique.html">Punaise diabolique</a>
+        <a href="moustiques.html">Moustique</a>
+        <a href="blattes.html">Blattes &amp; Cafards</a>
+        <a href="punaise_de_lit.html">Punaise de lit</a>
+        <a href="puces.html">Puces</a>
+        <a href="chenilles.html">Chenilles</a>
+        <a href="fourmis.html">Fourmis</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" >
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-content">
+         <h1 class="hero-title">syndrome de diogène et logement insalubre</h1>
+         <p class="hero-lead">Airobio intervient rapidement et efficacement pour remettre en état les logements affectés par le syndrome de Diogène ou les logements insalubres.</p>
+         <a href="contact.html" class="contact-btn">devis offert</a>
+        <a href="tel:+33553703369" class="contact-btn">05 53 70 33 69</a>
+        </div>
+      </div>
+    </section>
+<section class="wrap">
+        <h1 class="page-subtitle">SYNDROME DE DIOGÈNE</h1>
+
+    <section class="diogene-hero page-diogene">
+        <h2 class="diogene-heading">🧠 Le Syndrome de Diogène un résumé :</h2>
+      <div class="diogene-grid">
+        <div class="diogene-text">
+          <p>Le Syndrome de Diogène n’est pas une simple "habitude de rangement", c'est une souffrance psychique réelle. Mieux le comprendre, c’est mieux aider.</p>
+          <h3><strong>🔍 C’est quoi exactement ?</strong></h3>
+          <p>Il se définit par trois caractéristiques majeures :</p>
+          <ul>
+            <li><b>L’Incurie :</b> Une négligence totale de l’hygiène corporelle et de l’entretien de la maison.</li>
+            <li><b>La Syllogomanie :</b> Une accumulation compulsive d'objets ou de déchets.</li>
+            <li><b>L’Anosognosie :</b> Un déni de la situation insalubre.</li>
+            <li><b>L’Isolement :</b>Un retrait social et un refus d'aide (souvent lié au déni).</li>
+          </ul>
+          <h3><strong>⚠️ Les Risques : Pourquoi agir ?</strong></h3>
+          <ul>
+            <li><b>Santé :</b>Prolifération de bactéries, moisissures et germes.</li>
+            <li><b>Sécurité :</b>Risques d'incendie accrus et chutes.</li>
+            <li><b>Voisinage :</b>Mauvaises odeurs et invasion de nuisibles (insectes, rongeurs).</li>
+          </ul>
+      </div>
+
+      <figure class="diogene-figure">
+        <img src="assets/31.png" alt="Syndrome de Diogène - résumé illustré" />
+      </figure>
+    </section>
+<section class="diogene-details page-diogene">
+      <div class="diogene-grid reverse">
+        <div class="diogene-text">
+          <h3 class="section-title">🛠️L’intervention professionnelle d’Airobio : respect et efficacité</h3>
+          <p>Chez Airobio, nous avons développé une expertise spécifique pour la remise en état des logements affectés par le Syndrome de Diogène, en partenariat avec les familles, les services sociaux (CCAS) et les autorités compétentes. Notre approche est basée sur <strong>l'écoute</strong>, la <strong>discrétion</strong> et le <strong>respect</strong> de la personne concernée.</p>
+            <h4 class="subtitle">Les étapes clés de notre intervention :</h4>
+          <div class="airobio-table-wrap">
+            <table class="airobio-table" aria-label="Tableau des 7 étapes AIROBIO">
+              <thead>
+                <tr>
+                  <th>Étape</th>
+                  <th>Action</th>
+                  <th>Le "+" AIROBIO</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1. Diagnostic</td>
+                  <td>Devis gratuit & confidentiel</td>
+                  <td>Discrétion totale assurée.</td>
+                </tr>
+                <tr>
+                  <td>2. Sécurisation</td>
+                  <td>Protection du site</td>
+                  <td>Sécurité avant tout.</td>
+                </tr>
+                <tr>
+                  <td>3. Tri Humain</td>
+                  <td>On garde l'essentiel</td>
+                  <td>Respect des souvenirs et papiers.</td>
+                </tr>
+                <tr>
+                  <td>4. Débarras</td>
+                  <td>Évacuation certifiée</td>
+                  <td>Recyclage responsable.</td>
+                </tr>
+                <tr>
+                  <td>5. Désinfection</td>
+                  <td>Nettoyage extrême</td>
+                  <td>Traitement CERTIBIOCIDE.</td>
+                </tr>
+                <tr>
+                  <td>6. Nuisibles</td>
+                  <td>Éradication</td>
+                  <td>Stop aux insectes et rongeurs.</td>
+                </tr>
+                <tr>
+                  <td>7. Restitution</td>
+                  <td>Clés en main</td>
+                  <td>Un logement sain et respirable.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>AIROBIO s'engage à intervenir dans le respect total de la vie privée et de la dignité de l'occupant. Nous proposons un service clé en main pour restaurer la salubrité de l'habitat et contribuer, à notre échelle, à un nouveau départ.</p>
+        </div>
+
+        <figure class="diogene-figure">
+          <img src="assets/diogene9.jpg" alt="Cuisine en mauvais état" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="diogene-hero page-diogene">
+      <div class="diogene-grid">
+        <div class="diogene-text">
+          <h2 class="diogene-heading">Le syndrome de Diogène : comprendre pour mieux agir</h2>
+          <p>Le Syndrome de Diogène est un trouble comportemental complexe, souvent associé à une négligence extrême de l'hygiène personnelle et domestique (incurie) ainsi qu'à une accumulation compulsive d'objets ou de déchets (syllogomanie). Les personnes touchées vivent fréquemment dans un isolement social prononcé et peuvent présenter un déni de leur situation (anosognosie), rendant toute intervention délicate.</p>
+          <p>Cette pathologie, qui touche majoritairement les personnes âgées, mène à des logements gravement insalubres. Cela engendre non seulement un danger majeur pour la santé et la sécurité de l'occupant, mais également des nuisances importantes pour le voisinage (odeurs, prolifération de nuisibles, risques d'incendie).</p>
+          <p>Il est essentiel de comprendre que le Syndrome de Diogène n'est pas un choix de vie, mais la manifestation d'une souffrance psychique ou d'un trouble psychiatrique sous-jacent. L'intervention doit donc être menée avec la plus grande humanité et un professionnalisme rigoureux.</p>
+        </div>
+
+        <figure class="diogene-figure">
+          <img src="assets/diogene1.jpg" alt="Intérieur en état d'insalubrité" />
+        </figure>
+      </div>
+    </section>
+
+    
+
+    <section class="insalubre">
+      <h1 class="page-subtitle">LOGEMENT INSALUBRE</h1>
+
+      <div class="insalubre-grid page-diogene">
+        <div class="insalubre-text">
+          <h3 class="section-title">🚨Logements insalubres : intervention après incurie sévère ou décès</h3>
+          <p>L'insalubrité d'un logement ne résulte pas uniquement du Syndrome de Diogène. Elle peut être la conséquence d'une incurie prolongée (négligence de l'entretien et de l'hygiène) ou, malheureusement, survenir à la suite d'un décès survenu dans l'habitation. Ces situations requièrent une intervention de nettoyage et de désinfection qui dépasse largement les compétences d'une entreprise de nettoyage classique.</p>
+          <h3 class="section-title">🏠 Nettoyage après Incurie Sévère</h3>
+          <p>Un logement en état d'incurie est souvent caractérisé par une saleté extrême, une accumulation de détritus organiques, une prolifération de moisissures, et la présence de fluides corporels. Ces conditions créent un <b>risque sanitaire majeur</b> (germes, bactéries, virus, parasites) et rendent l'espace inhabitable.</p>
+          <p>Notre rôle, en tant qu'experts AIROBIO, est de rétablir un environnement sain et sûr. Nous procédons à :</p>
+          <ul>
+            <li>Le retrait sécurisé des déchets et des matières dangereuses.</li>
+            <li>ILe nettoyage intensif et la décontamination des surfaces.</li>
+            <li>La gestion des odeurs par des techniques de désodorisation professionnelles.</li>
+          </ul>
+          <h3 class="section-title">🕊️ Intervention Spécialisée après Décès</h3>
+          <p>Le nettoyage après un décès, qu'il soit naturel, accidentel ou en cas d'isolement, est l'une des interventions les plus délicates. La présence de fluides biologiques (sang, décomposition) expose à des <b>risques infectieux important</b>s et nécessite un protocole strict appelé <b>nettoyage post-mortem.</b></p>
+          <p>AIROBIO intervient avec une équipe formée et équipée pour ces situations difficiles. Nous assurons :</p>
+          <ul>
+            <li><b>La Désinfection Biologique :</b> Élimination complète de tous les contaminants biologiques par des agents virucides et bactéricides homologués (Norme CERTIBIOCIDE).</li>
+            <li><b>La Décontamination :</b> Traitement ciblé des zones ayant été en contact avec des matières biologiques.</li>
+            <li><b>La Discrétion et le Respect :</b> Nous travaillons avec la plus grande empathie et discrétion pour soulager les familles dans ces moments éprouvants, garantissant un retour aux lieux le plus serein possible.</li>
+            <p>Notre expertise en désinfection et décontamination est votre garantie d'une remise en état complète et certifiée de l'habitation, que ce soit face à l'insalubrité liée à l'incurie ou à la nécessité d'un nettoyage après événement traumatique.</p>
+          </ul>
+        </div>
+
+        <figure class="insalubre-figure">
+          <img src="assets/diogene8.jpg" alt="Couloir insalubre" />
+        </figure>
+      </div>
+    </section>
+  </section>
+  </main>
+
+  <footer class="site-banner" role="contentinfo" aria-label="Bandeau inférieur">
+    <div class="wrap">
+      <div class="banner-left">
+        <div class="left-item phone">
+          <h4>Téléphone :</h4>
+          <div>05 53 70 33 69<br>06 49 26 22 95</div>
+        </div>
+        <div class="left-item address">
+          <h4>Adresse :</h4>
+          <div>16 place de la révolution,<br>47300 Villeneuve‑sur‑Lot</div>
+        </div>
+      </div>
+
+      <div class="banner-center">
+        <a href="/" class="footer-logo" aria-label="AIROBIO — Accueil">
+          <img src="logo.png" alt="AIROBIO">
+        </a>
+      </div>
+
+      <div class="banner-right">
+        <div class="social">
+          <h4>Nos réseaux sociaux :</h4>
+          <div class="social-links">
+            <a href="#" class="social-btn facebook" aria-label="Facebook">Facebook</a>
+            <a href="#" class="social-btn instagram" aria-label="Instagram">Instagram</a>
+          </div>
+        </div>
+        <div class="siret">SIRET : 507 648 418 00022</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
